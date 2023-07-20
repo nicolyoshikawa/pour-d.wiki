@@ -11,6 +11,7 @@
 * Logged in users can delete their checkin/review.
 
 ## Review feed
+* Users can read a checkin/review.
 
 ## Profile
 * Users can sign up, log in, and log out.
