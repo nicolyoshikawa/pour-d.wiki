@@ -3,7 +3,6 @@
 * Users can read a drink's information.
 * Users can update a drink if they own it.
 * Users can delete a drink if they own it.
-* 
 
 ## Checkins / reviews - CRUD
 * Users can create a checkin/review for a drink.
