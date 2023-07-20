@@ -1,8 +1,8 @@
 ## Drinks - CRUD
-* C
-* R
-* U
-* D
+* Users can create a drink.
+* Users can read a drink's information.
+* Users can update a drink if they own it.
+* Users can delete a drink if they own it.
 
 ## Checkins / reviews - CRUD
 * C
