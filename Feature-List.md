@@ -7,8 +7,8 @@
 ## Checkins / reviews - CRUD
 * Users can create a checkin/review for a drink.
 * Users can read a checkin/review.
-* Users can update their review.
-* Users can delete their review.
+* Users can update their checkin/review.
+* Users can delete their checkin/review.
 
 ## Review feed
 
