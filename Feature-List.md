@@ -13,7 +13,7 @@
 
 ## Checkins / reviews - CRUD
 * Logged in users can create a checkin/review for a drink.
-_* Users can read a specific checkin/review.__
+*** Users can read a specific checkin/review.**
 _* Users can read all reviews for a drink._
 * Logged in users can update their checkin/review.
 * Logged in users can delete their checkin/review.
