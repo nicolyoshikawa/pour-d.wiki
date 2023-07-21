@@ -7,6 +7,7 @@
 ## Drinks - CRUD
 * Logged in users can create a drink with ABV, IBU, and description.
 * Users can read a specific drink's information.
+* Users can view all drinks.
 * Logged in users can update a drink if they own it.
 * Logged in users can delete a drink if they own it.
 
@@ -21,8 +22,9 @@
 
 
 ## Profile
-* Logged in users are directed to their profile page which displays their recent friend activity, and profile stats.
-* 
+* Users can view their profile page which displays their recent activity and profile stats.
+* Users can view the drinks they have created.
+* Users can view the reviews they have created. 
 
 ## Bonus: Friendships
 * Logged in users can add a friend.
