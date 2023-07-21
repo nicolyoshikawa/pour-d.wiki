@@ -1,6 +1,6 @@
 ## Drinks - CRUD
 * Logged in users can create a drink with ABV, IBU, and description.
-* Users can read a drink's information.
+* Users can read a specific drink's information.
 * Logged in users can update a drink if they own it.
 * Logged in users can delete a drink if they own it.
 
