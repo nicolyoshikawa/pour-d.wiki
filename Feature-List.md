@@ -12,13 +12,14 @@
 
 ## Review feed
 * Users can read a list of checkins/reviews.
+* Logged in users can add a friend.
 
 ## Profile
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in.
-* Logged in users are directed to their profile page which displays their ___.
-* Logged out users are directed to a page displaying several recent ___.
+* Logged in users are directed to their profile page which displays their recent friend activity, events, nearby events, and profile stats.
+* Logged out users are directed to a page displaying login, sign up, search bar, etc.
 
 ## Bonus: Friendships
 ## Bonus: Search
