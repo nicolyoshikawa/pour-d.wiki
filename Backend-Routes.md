@@ -2,13 +2,14 @@
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-
 ## Authentication
-* Users can sign up, log in, and log out.
-* Users can use a demo log in to try the site.
-* Users can't use certain features without logging in.
-* Logged out users are directed to a page displaying login, sign up, search bar, etc.
+* Users can sign up.
 
+  * `POST /api/users`
+
+* Users can log in.
+
+  * `POST /api/session`
 
 ## Profile
 * Users can view their profile page which displays their recent activity and profile stats.
