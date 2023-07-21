@@ -1,1 +1,1 @@
-Our database schema:
+![image](https://github.com/nicolyoshikawa/pour-d/assets/78172054/8529fb43-deae-4ef2-aa33-905b0ba1cefa)
