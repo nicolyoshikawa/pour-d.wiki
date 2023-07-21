@@ -28,7 +28,6 @@ _* Users can view their profile page which displays their recent activity and pr
   * `PUT /api/drinks/<int:id>`
 * Logged in users can delete a drink if they own it.
   * `DELETE /api/drinks/<int:id>`
-## Add an Image to a Drink based on the Drink's id
 * A logged in user can add an image to a specific drink if they own it.
   * `POST /api/drinks/<int:id>/images`
 
@@ -41,8 +40,6 @@ _* Users can view their profile page which displays their recent activity and pr
   * `PUT /api/reviews/<int:id>`
 * A logged in user can delete one of their own reviews, removing it from the list of visible reviews without causing a refresh/redirect.
   * `DELETE /api/reviews/<int:id>`
-
-## Add an Image to a Review based on the Review's id
 * A logged in user can add an image to a checkin/review for a drink.
   * `POST /api/reviews/<int:id>/images`
 
