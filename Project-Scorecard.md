@@ -1,1 +1,0 @@
-Scorecard is as follows:
