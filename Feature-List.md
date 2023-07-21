@@ -23,9 +23,9 @@
 
 
 ## Profile
-* Users can view their profile page which displays their recent activity and profile stats.
-* Users can view the drinks they have created.
-* Users can view the reviews they have created. 
+* _**Logged in users**_ can view their profile page which displays their recent activity and profile stats.
+* **_Logged in users_** can view the drinks they have created.
+* _**Logged in users**_ can view the reviews they have created. 
 
 ## Bonus: Friendships
 * Logged in users can add a friend.
