@@ -12,7 +12,7 @@
 
 ## Review feed
 * Users can read a list of checkins/reviews.
-* Logged in users can add a friend.
+
 
 ## Profile
 * Users can sign up, log in, and log out.
@@ -22,6 +22,7 @@
 * Logged out users are directed to a page displaying login, sign up, search bar, etc.
 
 ## Bonus: Friendships
+* Logged in users can add a friend.
 ## Bonus: Search
 ## Bonus: Venues
 ## Bonus: Badges
