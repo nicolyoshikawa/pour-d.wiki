@@ -1,0 +1,1 @@
+Frontend routes here are not required
