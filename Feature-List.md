@@ -1,3 +1,9 @@
+## Authentication
+* Users can sign up, log in, and log out.
+* Users can use a demo log in to try the site.
+* Users can't use certain features without logging in.
+* Logged out users are directed to a page displaying login, sign up, search bar, etc.
+
 ## Drinks - CRUD
 * Logged in users can create a drink with ABV, IBU, and description.
 * Users can read a specific drink's information.
@@ -15,13 +21,8 @@
 
 
 ## Profile
-* Users can't use certain features without logging in.
 * Logged in users are directed to their profile page which displays their recent friend activity, and profile stats.
-* Logged out users are directed to a page displaying login, sign up, search bar, etc.
-
-## Authentication
-* Users can sign up, log in, and log out.
-* Users can use a demo log in to try the site.
+* 
 
 ## Bonus: Friendships
 * Logged in users can add a friend.
