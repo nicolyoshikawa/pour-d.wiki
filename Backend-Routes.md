@@ -4,13 +4,12 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Checkins / reviews - CRUD
 * A logged in user can create a checkin/review for a drink.
-* Users can read a checkin/review for a drink.
-* A logged in user can update one of their own reviews.
-* A logged in user can delete one of their own reviews, removing it from the list of visible reviews without causing a refresh/redirect.
-
   * `POST /api/drinks/:id/reviews`
+* Users can read a checkin/review for a drink.
   * `GET /api/drinks/:id/reviews`
+* A logged in user can update one of their own reviews.
   * `PUT /api/reviews/:id`
+* A logged in user can delete one of their own reviews, removing it from the list of visible reviews without causing a refresh/redirect.
   * `DELETE /api/reviews/:id`
 
 
