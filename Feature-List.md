@@ -4,6 +4,11 @@
 * Users can't use certain features without logging in.
 * Logged out users are directed to a page displaying login, sign up, search bar, etc.
 
+## Profile
+* _**Logged in users**_ can view their profile page which displays their recent activity and profile stats.
+* **_Logged in users_** can view the drinks they have created.
+* _**Logged in users**_ can view the reviews they have created. 
+
 ## Drinks - CRUD
 * Logged in users can create a drink with ABV, IBU, and description.
 * Users can read a specific drink's information.
@@ -20,12 +25,6 @@
 
 ## Review feed
 * Users can read a list of checkins/reviews.
-
-
-## Profile
-* _**Logged in users**_ can view their profile page which displays their recent activity and profile stats.
-* **_Logged in users_** can view the drinks they have created.
-* _**Logged in users**_ can view the reviews they have created. 
 
 ## Bonus: Friendships
 * Logged in users can add a friend.
