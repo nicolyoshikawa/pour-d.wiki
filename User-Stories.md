@@ -83,27 +83,27 @@ Our project has the following user stories:
 
 ### Viewing Reviews
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent drinks.
-  * When I'm on the `/drinks` page:
-    * I can view the ten most recently posted drinks.
-      * So that I can read and interact with drinks of others.
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent reviews for a specific drink.
+  * When I'm on the `` page:
+    * I can view the ten most recently posted reviews.
+      * So that I can read and interact with reviews of others.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific drink and its associated ABV, IBU, and description.
-  * When I'm on the `/drinks/:id` page:**
-    * I can view the content of the drink, as well as the associated ABV, IBU, and description.
-      * So that I can read and interact with the drinks of others.
+* As a logged in _or_ logged out user, I want to be able to view a single review for a specific drink.
+  * When I'm on the `` page:
+    * I can view the content of the drink, as well as the reviews associated with it.
+      * So that I can read and interact with the reviews of others.
 
 
 ### Updating Reviews
 
-* As a logged in user, I want to be able to edit my drinks by clicking an Edit button associated with the drink anywhere that drink appears.
-  * When I'm on the `/drinks`, `/drinks/:id`, or `/users/:id/drinks` pages:
-    * I can click "Edit" to make permanent changes to drinks I have posted.
-      * So that I can fix any errors or make updates to my drinks.
+* As a logged in user, I want to be able to edit my reviews by clicking an Edit button associated with the drink anywhere that drink appears.
+  * When I'm on the ``, ``, or `` pages:
+    * I can click "Edit" to make permanent changes to reviews I have posted.
+      * So that I can fix any errors or make updates to my reviews.
 
 ### Deleting Reviews
 
-* As a logged in user, I want to be able to delete my drinks by clicking a Delete button associated with the drink anywhere that drink appears.
-  * When I'm on the `/drinks`, `/drinks/:id`, or `/users/:id/drinks` pages:
-    * I can click "Delete" to permanently delete a drink I have posted.
-      * So that when I no longer want to share a drink, I can easily remove it.
+* As a logged in user, I want to be able to delete my reviews by clicking a Delete button associated with the drink anywhere that drink appears.
+  * When I'm on the ``, ``, or `` pages:
+    * I can click "Delete" to permanently delete a review I have posted.
+      * So that when I no longer want to share a review, I can easily remove it.
