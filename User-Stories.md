@@ -45,6 +45,9 @@ Our project has the following user stories:
   * When I'm on the `/drinks/new` page:
     * I can fill out the new drink form and add a new drink.
       * So that I can share the drink with everyone.
+  * When I enter invalid data on the new drink form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries 
+      * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Viewing Drinks
 
@@ -80,6 +83,9 @@ Our project has the following user stories:
   * When I'm on the `/drinks/:id` page:
     * I can fill out the new checkin form and add a new review.
       * So that I can share the review with everyone.
+  * When I enter invalid data on the checkin/review form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries 
+      * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Viewing Reviews
 
@@ -100,6 +106,9 @@ Our project has the following user stories:
   * When I'm on the `/drinks/:id`, `/reviews/:id`, or `/users/:id/reviews` pages:
     * I can click "Edit" to make permanent changes to reviews I have posted.
       * So that I can fix any errors or make updates to my reviews.
+  * When I enter invalid data on the checkin/review form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries 
+      * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Deleting Reviews
 
