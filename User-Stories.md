@@ -97,13 +97,13 @@ Our project has the following user stories:
 ### Updating Reviews
 
 * As a logged in user, I want to be able to edit my reviews by clicking an Edit button associated with the drink anywhere that drink appears.
-  * When I'm on the ``, ``, or `` pages:
+  * When I'm on the `/drinks/:id`, ``, or `` pages:
     * I can click "Edit" to make permanent changes to reviews I have posted.
       * So that I can fix any errors or make updates to my reviews.
 
 ### Deleting Reviews
 
 * As a logged in user, I want to be able to delete my reviews by clicking a Delete button associated with the drink anywhere that drink appears.
-  * When I'm on the ``, ``, or `` pages:
+  * When I'm on the `/drinks/:id`, ``, or `` pages:
     * I can click "Delete" to permanently delete a review I have posted.
       * So that when I no longer want to share a review, I can easily remove it.
