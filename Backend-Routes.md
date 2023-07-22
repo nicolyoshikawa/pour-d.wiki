@@ -11,11 +11,11 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Profile
 _* Logged in users can view their profile page which displays their recent activity and profile stats._
 * Get the current user that is logged in.
-  * `GET /api/session/currentUser`
+  * `GET /api/currentUser/session`
 * Logged in users can view the drinks they have created.
-  * `GET /api/drinks/currentUser`
+  * `GET /api/currentUser/drinks`
 * Logged in users can view the reviews they have created. 
-  * `GET /api/reviews/currentUser`
+  * `GET /api/currentUser/reviews`
 
 ## Drinks - CRUD
 * Users can view all drinks.
