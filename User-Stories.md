@@ -135,4 +135,4 @@ Our project has the following user stories:
 
 * As a logged in _or_ logged out user, I want to be able to view a list of checkins/reviews.
   * When I'm on the `/home` page:
-    * I can view all checkin/review activity.
+    * I can view all _**checkin/review **_activity.
