@@ -1,1 +1,1 @@
-![image](https://github.com/nicolyoshikawa/pour-d/assets/78172054/ab2a14e9-92f4-4f4e-818d-d3051f148b3f)
+![image](https://github.com/nicolyoshikawa/pour-d/assets/78172054/2da25e7d-924d-4d38-af7e-9dcb94c1ab4e)
