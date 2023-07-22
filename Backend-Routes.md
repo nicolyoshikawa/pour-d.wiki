@@ -22,14 +22,12 @@ _* Logged in users can view their profile page which displays their recent activ
   * `GET /api/drinks`
 * Users can read a specific drink's information.
   * `GET /api/drinks/<int:id>`
-* Logged in users can create a drink with ABV, IBU, and description.
+* Logged in users can create a drink with ABV, IBU, description, and image.
   * `POST /api/drinks`
 * Logged in users can update a drink if they own it.
   * `PUT /api/drinks/<int:id>`
 * Logged in users can delete a drink if they own it.
   * `DELETE /api/drinks/<int:id>`
-* A logged in user can add an image to a specific drink if they own it.
-  * `POST /api/drinks/<int:id>/images`
 
 ## Checkins / reviews - CRUD
 * A logged in user can create a checkin/review for a drink.
@@ -40,8 +38,6 @@ _* Logged in users can view their profile page which displays their recent activ
   * `PUT /api/reviews/<int:id>`
 * A logged in user can delete one of their own reviews, removing it from the list of visible reviews without causing a refresh/redirect.
   * `DELETE /api/reviews/<int:id>`
-* A logged in user can add an image to a checkin/review for a drink.
-  * `POST /api/reviews/<int:id>/images`
 
 ## Review feed
 * Users can read a list of checkins/reviews.
