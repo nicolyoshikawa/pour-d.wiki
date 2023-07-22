@@ -67,6 +67,9 @@ Our project has the following user stories:
   * When I'm on the `/drinks`, `/drinks/:id`, or `/users/:id/drinks` pages:
     * I can click "Edit" to make permanent changes to drinks I have posted.
       * So that I can fix any errors or make updates to my drinks.
+  * When I enter invalid data on the new drink form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries 
+      * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Deleting Drinks
 
