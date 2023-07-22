@@ -39,8 +39,14 @@ Our project has the following user stories:
 ## Profile
 
 * As a logged in user, I want to be able to view my profile page which displays my recent activity and profile stats.
+  * When I'm on the `/users/:id` page:
+    * I can view my recent activity.
 * As a logged in user, I want to be able to view the drinks I have created.
+  * When I'm on the `/users/:id/drinks` page:
+    * I can view the drinks I have created.
 * As a logged in user, I want to be able to view the reviews I have created. 
+  * When I'm on the `/users/:id/reviews` page:
+    * I can view the reviews I have posted.
 
 ## Drinks
 
