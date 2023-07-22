@@ -36,6 +36,11 @@ Our project has the following user stories:
   * While on any page of the site:
     * I can log out of my account and be redirected to the landing page displaying login, sign up, search bar, etc.
       * So that I can easily log out to keep my information secure.
+## Profile
+
+* As a logged in user, I want to be able to view my profile page which displays my recent activity and profile stats.
+* As a logged in user, I want to be able to view the drinks I have created.
+* As a logged in user, I want to be able to view the reviews I have created. 
 
 ## Drinks
 
@@ -119,3 +124,7 @@ Our project has the following user stories:
   * When I'm on the `/drinks/:id`, `/reviews/:id`, or `/users/:id/reviews` pages:
     * I can click "Delete" to permanently delete a review I have posted.
       * So that when I no longer want to share a review, I can easily remove it.
+
+## Review feed
+
+* As a logged in user, I want to be able to view a list of checkins/reviews.
