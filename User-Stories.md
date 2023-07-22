@@ -1,4 +1,4 @@
-Our project has the following user stories: EXAMPLE
+Our project has the following user stories:
 ## Users
 
 ### Sign Up
