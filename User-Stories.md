@@ -77,20 +77,20 @@ Our project has the following user stories:
 ### Creating Reviews
 
 * As a logged in user, I want to be able to add a checkin/review for a drink.
-  * When I'm on the `` page:
+  * When I'm on the `/drinks/:id` page:
     * I can fill out the new checkin form and add a new review.
       * So that I can share the review with everyone.
 
 ### Viewing Reviews
 
 * As a logged in _or_ logged out user, I want to be able to view a selection of the most recent reviews for a specific drink.
-  * When I'm on the `` page:
-    * I can view the ten most recently posted reviews.
+  * When I'm on the `/drinks/:id` page:
+    * I can view the content of the drink, as well as the ten most recently posted reviews.
       * So that I can read and interact with reviews of others.
 
 * As a logged in _or_ logged out user, I want to be able to view a single review for a specific drink.
-  * When I'm on the `` page:
-    * I can view the content of the drink, as well as the reviews associated with it.
+  * When I'm on the `/reviews/:id` page:
+    * I can view the specific review of a drink.
       * So that I can read and interact with the reviews of others.
 
 
