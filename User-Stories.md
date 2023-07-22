@@ -34,7 +34,7 @@ Our project has the following user stories:
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying ______.
+    * I can log out of my account and be redirected to the landing page displaying login, sign up, search bar, etc.
       * So that I can easily log out to keep my information secure.
 
 ## Drinks
