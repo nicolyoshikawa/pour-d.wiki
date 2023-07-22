@@ -133,4 +133,6 @@ Our project has the following user stories:
 
 ## Review feed
 
-* As a logged in user, I want to be able to view a list of checkins/reviews.
+* As a logged in _or_ logged out user, I want to be able to view a list of checkins/reviews.
+  * When I'm on the `/home` page:
+    * I can view all checkin/review activity.
