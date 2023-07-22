@@ -71,3 +71,10 @@ Our project has the following user stories:
   * When I'm on the `/drinks`, `/drinks/:id`, or `/users/:id/drinks` pages:
     * I can click "Delete" to permanently delete a drink I have posted.
       * So that when I no longer want to share a drink, I can easily remove it.
+
+## Reviews
+
+### Creating Reviews
+### Viewing Reviews
+### Updating Reviews
+### Deleting Reviews
