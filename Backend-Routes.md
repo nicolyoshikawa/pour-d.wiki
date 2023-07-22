@@ -41,4 +41,4 @@ _* Logged in users can view their profile page which displays their recent activ
 
 ## Review feed
 * Users can read a list of checkins/reviews.
-
+  * `POST /api/home`
