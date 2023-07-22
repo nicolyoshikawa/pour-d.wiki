@@ -37,37 +37,37 @@ Our project has the following user stories: EXAMPLE
     * I can log out of my account and be redirected to a page displaying ______.
       * So that I can easily log out to keep my information secure.
 
-## FauxTweets
+## Drinks
 
-### Create FauxTweets
+### Create Drinks
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to add a new drink.
+  * When I'm on the `/drinks/new` page:
+    * I can fill out the new drink form and add a new drink.
+      * So that I can share the drink with everyone.
 
-### Viewing FauxTweets
+### Viewing Drinks
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent drinks.
+  * When I'm on the `/drinks` page:
+    * I can view the ten most recently posted drinks.
+      * So that I can read and interact with drinks of others.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in _or_ logged out user, I want to be able to view a specific drink and its associated ABV, IBU, and description.
+  * When I'm on the `/drinks/:id` page:
+    * I can view the content of the drink, as well as the associated ABV, IBU, and description.
+      * So that I can read and interact with the drinks of others.
 
-### Updating FauxTweets
+### Updating Drinks
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I want to be able to edit my drinks by clicking an Edit button associated with the drink anywhere that drink appears.
+  * When I'm on the `/drinks`, `/drinks/:id`, or `/users/:id/drinks` pages:
+    * I can click "Edit" to make permanent changes to drinks I have posted.
+      * So that I can fix any errors or make updates to my drinks.
 
-### Deleting FauxTweets
+### Deleting Drinks
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to delete my drinks by clicking a Delete button associated with the drink anywhere that drink appears.
+  * When I'm on the `/drinks`, `/drinks/:id`, or `/users/:id/drinks` pages:
+    * I can click "Delete" to permanently delete a drink I have posted.
+      * So that when I no longer want to share a drink, I can easily remove it.
