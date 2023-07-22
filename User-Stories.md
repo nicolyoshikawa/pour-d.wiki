@@ -1,6 +1,4 @@
 Our project has the following user stories:
-# User Stories
-
 ## Users
 
 ### Sign Up
