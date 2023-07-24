@@ -18,9 +18,9 @@ _* Logged in users can view their profile page which displays their recent activ
   * `GET /api/currentUser/reviews`
 
 ## Drinks - CRUD
-*** Users can view all drinks.**
-  *** `GET /api/drinks`**
-  *** `GET /api/home`**
+** Users can view all drinks.**
+  ** `GET /api/drinks`**
+  ** `GET /api/home`**
 * Users can read a specific drink's information.
   * `GET /api/drinks/<int:id>`
 * Logged in users can create a drink with ABV, IBU, description, and image.
