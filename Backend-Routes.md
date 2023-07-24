@@ -42,7 +42,7 @@ _* Logged in users can view their profile page which displays their recent activ
 *** Users can read a list of checkins/reviews.**
   *** `GET /api/home`**
 
-Bonus: Friendships
+## Bonus: Friendships
 * A logged in user can add a friend.
   * `POST /api/friends/<int:id>`
 * A logged in user can view their friend's activity.
