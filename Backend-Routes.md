@@ -18,9 +18,9 @@ _* Logged in users can view their profile page which displays their recent activ
   * `GET /api/currentUser/reviews`
 
 ## Drinks - CRUD
-** Users can view all drinks.**
-  ** `GET /api/drinks`**
-  ** `GET /api/home`**
+* Users can view all drinks.
+  * **`GET /api/drinks`**
+  * **`GET /api/home`**
 * Users can read a specific drink's information.
   * `GET /api/drinks/<int:id>`
 * Logged in users can create a drink with ABV, IBU, description, and image.
@@ -39,8 +39,8 @@ _* Logged in users can view their profile page which displays their recent activ
   * `PUT /api/reviews/<int:id>`
 * A logged in user can delete one of their own reviews, removing it from the list of visible reviews without causing a refresh/redirect.
   * `DELETE /api/reviews/<int:id>`
-*** Users can read a list of checkins/reviews.**
-  *** `GET /api/home`**
+* ** Users can read a list of checkins/reviews.**
+  * ** `GET /api/home`**
 
 ## Bonus: Friendships
 * A logged in user can add a friend.
