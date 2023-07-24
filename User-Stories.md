@@ -136,3 +136,26 @@ Our project has the following user stories:
 * As a logged in _or_ logged out user, I want to be able to view a list of checkins/reviews.
   * When I'm on the `/home` page:
     * I can view all _**checkin/review**_ activity.
+
+## Reviews
+
+### Creating Friends
+
+* As a logged in user, I want to be able to add a friend.
+  * When I'm on the `` page:
+    * I can add a friend.
+      * So that I can share the review with friends.
+
+### Viewing Friends
+
+* As a logged in user, I want to be able to view a selection of the most recent reviews made by my friends.
+  * When I'm on the `` page:
+    * I can view the content of the drink, as well as the ten most recently posted reviews.
+      * So that I can read and interact with reviews that my friend has created.
+
+### Deleting Friends
+
+* As a logged in user, I want to be able to delete a friend.
+  * When I'm on the `/friends/:id`, or `/users/:id/friends` pages:
+    * I can click "Delete" to permanently delete a friend.
+      * So that when I no longer want to see a friend's activity, I can easily remove it.
