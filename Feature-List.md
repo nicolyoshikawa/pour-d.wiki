@@ -20,14 +20,15 @@
 * Logged in users can create a checkin/review for a drink.
 * **_Users can read a specific checkin/review._**
 * **_Users can read all reviews for a drink._**
+* Users can read a list of checkins/reviews.
 * Logged in users can update their checkin/review.
 * Logged in users can delete their checkin/review.
 
-## Review feed
-* Users can read a list of checkins/reviews.
-
 ## Bonus: Friendships
 * Logged in users can add a friend.
+* Logged in users can view their friend's activity.
+* Logged in users can delete a friend.
+
 ## Bonus: Search
 ## Bonus: Venues
 ## Bonus: Badges
