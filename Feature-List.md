@@ -24,7 +24,7 @@
 * Logged in users can update their checkin/review.
 * Logged in users can delete their checkin/review.
 
-## Bonus: Friendships
+## Friendships
 * Logged in users can view pending friend requests.
 * Logged in users can add a friend.
 * Logged in users can accept a friend request.
