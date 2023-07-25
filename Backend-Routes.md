@@ -40,7 +40,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user can read a list of checkins/reviews.
   * `GET /api/home`
 
-## Bonus: Friendships
+## Friendships
 * A logged in user can view pending friend request to accept/reject.
   * `GET /api/currentUser/pending`
 * A logged in user can add a friend.
