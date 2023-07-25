@@ -133,25 +133,32 @@ Our project has the following user stories:
 
 ## Review feed
 
-* As a logged in _or_ logged out user, I want to be able to view a list of checkins/reviews.
+* As a logged in user, I want to be able to view a list of checkins/reviews.
   * When I'm on the `/home` page:
-    * I can view all _**checkin/review**_ activity.
+    * I can view all checkin/review activity.
+* As a logged out user, I want to be able to view the landing page.
+  * When I'm on the `/home` page:
+    * I can view  the sign up, login, demo user buttons along with the logo and description of the app.
 
 ## Friendships
 
 ### Creating Friends
 
 * As a logged in user, I want to be able to add a friend.
-  * When I'm on the `` page:
+  * When I'm on the `/friends` or `/friends/:id` page:
     * I can add a friend.
       * So that I can share the review with friends.
 
 ### Viewing Friends
 
+* As a logged in user, I want to be able to view a list of who my friends are.
+  * When I'm on the `/friends` page:
+    * I can view the a list of the users I am friends with.
+      * So that I can read and interact with my friend list.
 * As a logged in user, I want to be able to view a selection of the most recent reviews made by my friends.
-  * When I'm on the `` page:
-    * I can view the content of the drink, as well as the ten most recently posted reviews.
-      * So that I can read and interact with reviews that my friend has created.
+  * When I'm on the `/friends/:id` page:
+    * I can view my friend's activity.
+      * So that I can read and interact with the reviews my friend has posted.
 
 ### Deleting Friends
 
