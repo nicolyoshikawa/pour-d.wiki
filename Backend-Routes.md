@@ -38,7 +38,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user can delete one of their own reviews, removing it from the list of visible reviews without causing a refresh/redirect.
   * `DELETE /api/reviews/<int:id>`
 * A logged in user can read a list of checkins/reviews.
-  * `GET /api/home`
+  * `GET /api/reviews`
 
 ## Friendships
 * A logged in user can view pending friend request to accept/reject.
