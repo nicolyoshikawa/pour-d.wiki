@@ -137,7 +137,7 @@ Our project has the following user stories:
   * When I'm on the `/home` page:
     * I can view all _**checkin/review**_ activity.
 
-## Reviews
+## Friendships
 
 ### Creating Friends
 
