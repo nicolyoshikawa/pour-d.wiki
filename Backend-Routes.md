@@ -46,9 +46,9 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user can add a friend.
   * `POST /api/friend/request/targetId`
 * A logged in user can accept a friend request.
-  * `POST /api/friend/accept/targetId`
+  * `PUT /api/friend/accept/targetId`
 * A logged in user can reject a friend request.
-  * `POST /api/friend/reject/targetId`
+  * `DELETE /api/friend/reject/targetId`
 * A logged in user can delete a friend.
   * `DELETE /api/friend/remove/targetId`
 * A logged in user can view their friend's activity.
