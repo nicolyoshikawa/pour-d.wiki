@@ -33,7 +33,7 @@ _* Logged in users can view their profile page which displays their recent activ
 * A logged in user can create a checkin/review for a drink.
   * `POST /api/drinks/<int:id>/reviews`
 * Users can read a checkin/review for a drink.
-  * `GET /api/drinks/<int:id>/reviews`
+  * `GET /api/drinks/<int:id>/reviews/<int:id>`
 * A logged in user can update one of their own reviews.
   * `PUT /api/reviews/<int:id>`
 * A logged in user can delete one of their own reviews, removing it from the list of visible reviews without causing a refresh/redirect.
