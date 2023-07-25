@@ -41,7 +41,7 @@ This web app uses the following API routes to dynamically update the page to cre
   * `GET /api/home`
 
 ## Bonus: Friendships
-* A logged in user can view pending friend requests.
+* A logged in user can view pending friend request to accept/reject.
   * `GET /api/currentUser/pending`
 * A logged in user can add a friend.
   * `POST /api/friend/request/targetId`
