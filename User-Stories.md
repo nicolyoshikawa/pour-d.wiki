@@ -160,6 +160,11 @@ Our project has the following user stories:
     * I can view my friend's activity.
       * So that I can read and interact with the reviews my friend has posted.
 
+### Updating Friends
+* As a logged in user, I want to be able to edit my friend list.
+  * When I'm on the `/users/pending` page:
+    * I can see a list of pending friend requests and accept or reject the request.
+
 ### Deleting Friends
 
 * As a logged in user, I want to be able to delete a friend.
