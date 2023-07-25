@@ -42,13 +42,15 @@ _* Logged in users can view their profile page which displays their recent activ
   * `GET /api/home`
 
 ## Bonus: Friendships
+* A logged in user can view pending friend requests.
+  * `GET /api/currentUser/pending`
 * A logged in user can add a friend.
   * `POST /api/friend/request/targetId`
 * A logged in user can accept a friend request.
   * `POST /api/friend/accept/targetId`
 * A logged in user can reject a friend request.
   * `POST /api/friend/reject/targetId`
-* A logged in user can view their friend's activity.
-  * `GET /api/currentUser/pending`
 * A logged in user can delete a friend.
   * `DELETE /api/friend/remove/targetId`
+* A logged in user can view their friend's activity.
+  * `GET /api/currentUser/friend-activity`
