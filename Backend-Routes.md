@@ -32,7 +32,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user can create a checkin/review for a drink.
   * `POST /api/drinks/<int:id>/reviews`
 * Users can read a checkin/review for a drink.
-  * `GET /api/drinks/<int:id>/reviews/<int:id>`
+  * `GET /api/drinks/<int:id>/reviews/<int:review_id>`
 * A logged in user can update one of their own reviews.
   * `PUT /api/reviews/<int:id>`
 * A logged in user can delete one of their own reviews, removing it from the list of visible reviews without causing a refresh/redirect.
