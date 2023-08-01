@@ -29,18 +29,18 @@ This web app uses the following API routes to dynamically update the page to cre
   * `DELETE /api/drinks/<int:id>`
 
 ## Checkins / reviews - CRUD
-* A logged in user can create a checkin/review for a drink.
-  * `POST /api/drinks/<int:id>/reviews`
-* Users can read all checkin/reviews for a drink.
-  * `GET /api/drinks/<int:id>/reviews`
+* User can read a list of checkins/reviews.
+  * `GET /api/reviews`
 * Users can read a checkin/reviews for a drink.
   * `GET /api/reviews/<int:id>`
+* Users can read all checkin/reviews for a drink.
+  * `GET /api/drinks/<int:id>/reviews`
+* A logged in user can create a checkin/review for a drink.
+  * `POST /api/drinks/<int:id>/reviews`
 * A logged in user can update one of their own reviews.
   * `PUT /api/reviews/<int:id>`
 * A logged in user can delete one of their own reviews, removing it from the list of visible reviews without causing a refresh/redirect.
   * `DELETE /api/reviews/<int:id>`
-* A logged in user can read a list of checkins/reviews.
-  * `GET /api/reviews`
 
 ## Friendships
 * A logged in user can view pending friend request to accept/reject.
