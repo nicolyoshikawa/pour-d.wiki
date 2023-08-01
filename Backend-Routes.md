@@ -43,6 +43,8 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Friendships
 * A logged in user can view pending friend request to accept/reject.
   * `GET /api/currentUser/pending`
+* A logged in user can view their friend's activity.
+  * `GET /api/currentUser/friend-activity`
 * A logged in user can add a friend.
   * `POST /api/friend/request/targetId`
 * A logged in user can accept a friend request.
@@ -51,5 +53,3 @@ This web app uses the following API routes to dynamically update the page to cre
   * `DELETE /api/friend/reject/targetId`
 * A logged in user can delete a friend.
   * `DELETE /api/friend/remove/targetId`
-* A logged in user can view their friend's activity.
-  * `GET /api/currentUser/friend-activity`
