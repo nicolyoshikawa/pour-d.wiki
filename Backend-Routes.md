@@ -4,9 +4,9 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Authentication
 * Users can sign up.
-  * `POST /api/signup`
+  * `POST /api/auth/signup`
 * Users can log in.
-  * `POST /api/login`
+  * `POST /api/auth/login`
 
 ## Profile
 * Get the current user that is logged in.
