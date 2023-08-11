@@ -5,9 +5,9 @@
 * Logged out users are directed to a page displaying login, sign up, search bar, etc.
 
 ## Profile
-* _**Logged in users**_ can view their profile page which displays their recent activity and profile stats.
-* **_Logged in users_** can view the drinks they have created.
-* _**Logged in users**_ can view the reviews they have created. 
+* Logged in users can view their profile page which displays their recent activity and profile stats.
+* Logged in users can view the drinks they have created.
+* Logged in users can view the reviews they have created. 
 
 ## Drinks - CRUD
 * Logged in users can create a drink with ABV, IBU, and description.
@@ -18,8 +18,7 @@
 
 ## Checkins / reviews - CRUD
 * Logged in users can create a checkin/review for a drink.
-* **_Users can read a specific checkin/review._**
-* **_Users can read all reviews for a drink._**
+* Users can read all reviews for a drink.
 * Users can read a list of checkins/reviews.
 * Logged in users can update their checkin/review.
 * Logged in users can delete their checkin/review.
