@@ -74,8 +74,8 @@ Our project has the following user stories:
 
 ### Updating Drinks
 
-* As a logged in user, I want to be able to edit my drinks by clicking an Edit button associated with the drink anywhere that drink appears.
-  * When I'm on the `/drinks`, `/drinks/:id`, or `/users/:id/drinks` pages:
+* As a logged in user, I want to be able to edit my drinks by clicking an Edit button associated with the drink.
+  * When I'm on the `/my-drinks` page:
     * I can click "Edit" to make permanent changes to drinks I have posted.
       * So that I can fix any errors or make updates to my drinks.
   * When I enter invalid data on the new drink form:
@@ -84,8 +84,8 @@ Our project has the following user stories:
 
 ### Deleting Drinks
 
-* As a logged in user, I want to be able to delete my drinks by clicking a Delete button associated with the drink anywhere that drink appears.
-  * When I'm on the `/drinks`, `/drinks/:id`, or `/users/:id/drinks` pages:
+* As a logged in user, I want to be able to delete my drinks by clicking a Delete button associated with the drink.
+  * When I'm on the `/my-drinks` page:
     * I can click "Delete" to permanently delete a drink I have posted.
       * So that when I no longer want to share a drink, I can easily remove it.
 
