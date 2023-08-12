@@ -16,16 +16,16 @@
 * Logged in users can update a drink if they own it.
 * Logged in users can delete a drink if they own it.
 
-## Checkins / reviews - CRUD
-* Logged in users can create a checkin/review for a drink.
+## Reviews - CRUD
+* Logged in users can create a review for a drink.
 * Users can read all reviews for a drink.
-* Users can read a list of checkins/reviews.
-* Logged in users can update their checkin/review.
-* Logged in users can delete their checkin/review.
+* Users can read a list of reviews.
+* Logged in users can update their review.
+* Logged in users can delete their review.
 
 ## Friendships
 * Logged in users can view pending friend requests.
-* Logged in users can add a friend.
+* Logged in users can add a friend. *Coming soon
 * Logged in users can accept a friend request.
 * Logged in users can reject a friend request.
 * Logged in users can delete a friend.
