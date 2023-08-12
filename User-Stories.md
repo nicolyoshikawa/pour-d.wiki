@@ -103,21 +103,21 @@ Our project has the following user stories:
 
 ### Viewing Reviews
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent reviews for a specific drink.
+* As a logged in _or_ logged out user, I want to be able to view reviews for a specific drink.
   * When I'm on the `/drinks/:id` page:
-    * I can view the content of the drink, as well as the ten most recently posted reviews.
+    * I can view the content of the drink, as well as the posted reviews.
       * So that I can read and interact with reviews of others.
 
-* As a logged in _or_ logged out user, I want to be able to view a single review for a specific drink.
-  * When I'm on the `/reviews/:id` page:
-    * I can view the specific review of a drink.
+* As a logged in _or_ logged out user, I want to be able to view all reviews.
+  * When I'm on the `/home` page:
+    * I can view the latest reviews of all drinks.
       * So that I can read and interact with the reviews of others.
 
 
 ### Updating Reviews
 
 * As a logged in user, I want to be able to edit my reviews by clicking an Edit button associated with the drink anywhere that drink appears.
-  * When I'm on the `/drinks/:id`, `/reviews/:id`, or `/users/:id/reviews` pages:
+  * When I'm on the `/drinks/:id`, `/home`, or `/my-profile` pages:
     * I can click "Edit" to make permanent changes to reviews I have posted.
       * So that I can fix any errors or make updates to my reviews.
   * When I enter invalid data on the checkin/review form:
@@ -127,7 +127,7 @@ Our project has the following user stories:
 ### Deleting Reviews
 
 * As a logged in user, I want to be able to delete my reviews by clicking a Delete button associated with the drink anywhere that drink appears.
-  * When I'm on the `/drinks/:id`, `/reviews/:id`, or `/users/:id/reviews` pages:
+  * When I'm on the `/drinks/:id`, `/home`, or `/my-profile` pages:
     * I can click "Delete" to permanently delete a review I have posted.
       * So that when I no longer want to share a review, I can easily remove it.
 
@@ -162,12 +162,12 @@ Our project has the following user stories:
 
 ### Updating Friends
 * As a logged in user, I want to be able to edit my friend list.
-  * When I'm on the `/users/pending` page:
+  * When I'm on the `/friends` page:
     * I can see a list of pending friend requests and accept or reject the request.
 
 ### Deleting Friends
 
 * As a logged in user, I want to be able to delete a friend.
-  * When I'm on the `/friends/:id`, or `/users/:id/friends` pages:
+  * When I'm on the `/friends` page:
     * I can click "Delete" to permanently delete a friend.
       * So that when I no longer want to see a friend's activity, I can easily remove it.
