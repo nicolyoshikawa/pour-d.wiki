@@ -17,6 +17,8 @@ This web app uses the following API routes to dynamically update the page to cre
   * `GET /api/currentUser/drinks`
 * Logged in users can view the reviews they have created. 
   * `GET /api/currentUser/reviews`
+* Logged in users can view the friends they have. 
+  * `GET /api/currentUser/friends`
 
 ## Drinks - CRUD
 * Users can view all drinks.
