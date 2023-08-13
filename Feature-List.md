@@ -25,11 +25,11 @@
 
 ## Friendships
 * Logged in users can view pending friend requests.
-* Logged in users can add a friend. *Coming soon
 * Logged in users can accept a friend request.
 * Logged in users can reject a friend request.
 * Logged in users can delete a friend.
 * Logged in users can view their friend's activity.
+* Logged in users can add a friend. *Coming soon*
 
 
 ## Bonus: Search
