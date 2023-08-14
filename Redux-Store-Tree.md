@@ -1,8 +1,10 @@
 Pour'd uses the following Redux Store:
 
 ## session
-- user
-  - User information
+- set user
+  - Sets the logged in user
+- remove user
+  - Removes the logged in user
 
 ## drinks
 - load drinks
