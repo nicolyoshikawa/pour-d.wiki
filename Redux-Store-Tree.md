@@ -23,7 +23,14 @@ Pour'd uses the following Redux Store:
 
 ## reviews
 - '1'
-  - Review details
+  - List of all reviews
 - '2'
-  - Review details
-- ...
+  - List of reviews by id
+- '2'
+  - List of reviews by drink id
+- '2'
+  - Create a review
+- '2'
+  - Edit a review
+- '2'
+  - Delete a review
