@@ -33,5 +33,7 @@
 
 
 ## Bonus: Search
+* Users are able to search for different beers from the landing page.
+* Logged in users are able to search for different beers from the home page.
 ## Bonus: Venues
 ## Bonus: Badges
