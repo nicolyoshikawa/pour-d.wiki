@@ -22,15 +22,15 @@ Pour'd uses the following Redux Store:
   - List of pending friend requests for the current user
 
 ## reviews
-- '1'
+- load reviews
   - List of all reviews
-- '2'
+- load review by id
   - List of reviews by id
-- '2'
+- load review by drink id
   - List of reviews by drink id
-- '2'
-  - Create a review
-- '2'
-  - Edit a review
-- '2'
-  - Delete a review
+- create a review
+  - Adds a new review to the drink
+- edit a review
+  - Update a review that the current user owns
+- delete a review
+  - Delete a review that the current user owns
