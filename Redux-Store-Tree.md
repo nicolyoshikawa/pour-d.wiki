@@ -5,29 +5,34 @@ Pour'd uses the following Redux Store:
   - User information
 
 ## drinks
-- '1'
-  - Drink details
-- '2'
-  - Drink details
-- ...
+- load drinks
+  - Gets a list of all drinks
+- load drink by id
+  - Gets a list of drinks by id
+- create a drink
+  - Adds a new drink to the list of drinks
+- edit a drink
+  - Update a drink that the current user owns
+- delete a drink
+  - Delete a drink that the current user owns
 
 ## currUser
 - drinks
-  - List of drinks owned by the current user
+  - Gets a list of drinks owned by the current user
 - reviews
-  - List of reviews made by the current user
+  - Gets a list of reviews made by the current user
 - friends
-  - List of friends of the current user
+  - Gets a list of friends of the current user
 - pendings
-  - List of pending friend requests for the current user
+  - Gets a list of pending friend requests for the current user
 
 ## reviews
 - load reviews
-  - List of all reviews
+  - Gets a list of all reviews
 - load review by id
-  - List of reviews by id
+  - Gets a list of reviews by id
 - load review by drink id
-  - List of reviews by drink id
+  - Gets a list of reviews by drink id
 - create a review
   - Adds a new review to the drink
 - edit a review
