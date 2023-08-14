@@ -7,6 +7,7 @@ Pour'd has the following frontend routes:
 | /signup              | Sign up for a Pour'd account                                  |
 | /home                | Home page listing the latest reviews, user stats, and top drinks of Pour'd on the side |
 | /drinks              | All drinks page listing drinks and their details             |
+| /drinks/:id          | A specific drink and it's details             |
 | /drinks/top-rated    | Top 25 drinks and their details                              |
 | /drinks/new          | Create a new drink form page                                  |
 | /my-drinks           | Manage your created drinks; edit details or delete the drink  |
