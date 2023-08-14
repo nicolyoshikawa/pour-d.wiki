@@ -20,10 +20,10 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Drinks - CRUD
 * Users can view all drinks.
   * `GET /api/drinks`
-* Users can read a specific drink's information.
-  * `GET /api/drinks/<int:id>`
 * Logged in users can create a drink with ABV, IBU, description, and image.
   * `POST /api/drinks`
+* Users can read a specific drink's information.
+  * `GET /api/drinks/<int:id>`
 * Logged in users can update a drink if they own it.
   * `PUT /api/drinks/<int:id>`
 * Logged in users can delete a drink if they own it.
@@ -44,10 +44,10 @@ This web app uses the following API routes to dynamically update the page to cre
   * `POST /api/drinks/<int:id>/reviews`
 
 ## Friendships
-* A logged in user can view pending friend requests.
-  * `GET /api/currentUser/pending`
 * Logged in users can view the friends they have. 
   * `GET /api/currentUser/friends`
+* A logged in user can view pending friend requests.
+  * `GET /api/currentUser/pending`
 * A logged in user can view their friend's activity.
   * `GET /api/currentUser/friend-activity`
 * A logged in user can add a friend.
@@ -56,5 +56,5 @@ This web app uses the following API routes to dynamically update the page to cre
   * `PUT /api/friend/accept/<int:targetId>`
 * A logged in user can reject a friend request.
   * `DELETE /api/friend/reject/<int:targetId>`
-* A logged in user can delete a friend.
+* A logged in user can unfriend a friend.
   * `DELETE /api/friend/remove/<int:targetId>`
