@@ -15,8 +15,7 @@ This web app uses the following API routes to dynamically update the page to cre
   * `GET /api/currentUser/drinks`
 * Logged in users can view the reviews they have created. 
   * `GET /api/currentUser/reviews`
-* Logged in users can view the friends they have. 
-  * `GET /api/currentUser/friends`
+
 
 ## Drinks - CRUD
 * Users can view all drinks.
@@ -30,14 +29,14 @@ This web app uses the following API routes to dynamically update the page to cre
 * Logged in users can delete a drink if they own it.
   * `DELETE /api/drinks/<int:id>`
 
-## Checkins / reviews - CRUD
-* User can read a list of checkins/reviews.
+## Reviews - CRUD
+* User can read a list of reviews.
   * `GET /api/reviews`
-* Users can read a checkin/reviews for a drink.
+* Users can read a review for a drink.
   * `GET /api/reviews/<int:id>`
-* Users can read all checkin/reviews for a drink.
+* Users can read all reviews for a drink.
   * `GET /api/drinks/<int:id>/reviews`
-* A logged in user can create a checkin/review for a drink.
+* A logged in user can create a review for a drink.
   * `POST /api/drinks/<int:id>/reviews`
 * A logged in user can update one of their own reviews.
   * `PUT /api/reviews/<int:id>`
@@ -45,15 +44,17 @@ This web app uses the following API routes to dynamically update the page to cre
   * `DELETE /api/reviews/<int:id>`
 
 ## Friendships
-* A logged in user can view pending friend request to accept/reject.
+* A logged in user can view pending friend requests.
   * `GET /api/currentUser/pending`
+* Logged in users can view the friends they have. 
+  * `GET /api/currentUser/friends`
 * A logged in user can view their friend's activity.
   * `GET /api/currentUser/friend-activity`
 * A logged in user can add a friend.
-  * `POST /api/friend/request/targetId`
+  * `POST /api/friend/request/<int:targetId>`
 * A logged in user can accept a friend request.
-  * `PUT /api/friend/accept/targetId`
+  * `PUT /api/friend/accept/<int:targetId>`
 * A logged in user can reject a friend request.
-  * `DELETE /api/friend/reject/targetId`
+  * `DELETE /api/friend/reject/<int:targetId>`
 * A logged in user can delete a friend.
-  * `DELETE /api/friend/remove/targetId`
+  * `DELETE /api/friend/remove/<int:targetId>`
