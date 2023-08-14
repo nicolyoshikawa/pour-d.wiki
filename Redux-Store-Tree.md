@@ -1,7 +1,5 @@
 Pour'd uses the following Redux Store:
 
-# Redux Store Tree
-
 ## session
 - user
   - User information
