@@ -36,6 +36,7 @@ Our project has the following user stories:
   * While on any page of the site:
     * I can log out of my account and be redirected to the landing page displaying login, sign up, search bar, etc.
       * So that I can easily log out to keep my information secure.
+
 ## Profile
 
 * As a logged in user, I want to be able to view my profile page which displays my recent activity and profile stats.
@@ -93,11 +94,11 @@ Our project has the following user stories:
 
 ### Creating Reviews
 
-* As a logged in user, I want to be able to add a checkin/review for a drink.
+* As a logged in user, I want to be able to add a review for a drink.
   * When I'm on the `/drinks/:id` page:
-    * I can fill out the new checkin form and add a new review.
+    * I can fill out the new review form and add a new review.
       * So that I can share the review with everyone.
-  * When I enter invalid data on the checkin/review form:
+  * When I enter invalid data on the review form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries 
       * So that I can try again without needing to refill forms I entered valid data into.
 
